@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>One Page Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>My One-Page Website</h1>
+        <p>Welcome to my simple one-page site with a JavaScript lightbox gallery.</p>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About</h2>
+            <p>
+                This page was created for my HTML, CSS and JavaScript course.  
+                Below is a gallery of images that opens in a lightbox when you click them.
+            </p>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <h2>Photo Gallery</h2>
+            <p>Click on any image to view it in a larger lightbox.</p>
+
+            <div class="thumbs">
+                <!-- Replace the src paths with your own images if you want -->
+                <img src="images/photo1.jpg" alt="Beautiful landscape 1" class="lightbox-img">
+                <img src="images/photo2.jpg" alt="Beautiful landscape 2" class="lightbox-img">
+                <img src="images/photo3.jpg" alt="Beautiful landscape 3" class="lightbox-img">
+            </div>
+        </section>
+    </main>
+
+    <!-- LIGHTBOX / MODAL -->
+    <div id="lightbox" class="lightbox hidden">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-image" class="lightbox-content" alt="">
+        <p id="lightbox-caption"></p>
+    </div>
+
+    <!-- LINK TO YOUR JS FILE -->
+    <script src="JS/one_page_website.js"></script>
+</body>
+</html>
